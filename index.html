@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Graceful To-Do App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📝 My To-Do List</h1>
+    <button id="toggleTheme">🌙 Dark Mode</button>
+    <form id="taskForm">
+      <input type="text" id="taskTitle" placeholder="Task Title" required />
+      <input type="datetime-local" id="taskTime" required />
+      <textarea id="taskDesc" placeholder="Task Description"></textarea>
+      <select id="taskPriority">
+        <option value="Low">Low</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="High">High</option>
+      </select>
+      <button type="submit">Add Task</button>
+    </form>
+
+    <p id="msgBox" class="hidden">✅ Task Added Successfully!</p>
+
+    <div class="task-list">
+      <h2>📋 Upcoming Tasks</h2>
+      <ul id="taskList"></ul>
+    </div>
+
+    <div class="task-list completed">
+      <h2>✅ Completed Tasks</h2>
+      <ul id="completedList"></ul>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
